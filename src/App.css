@@ -182,3 +182,22 @@
     border-right-color: var(--border);
   }
 }
+.destination-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.destination-list > li {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+@media (min-width: 640px) {
+  .destination-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
